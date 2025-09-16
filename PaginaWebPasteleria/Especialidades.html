@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panadería Delicia - Especialidades</title>
+    <meta
+      name="description"
+      content="Descubre nuestras especialidades: panes artesanales, pasteles, pizzas y promociones exclusivas en Panadería Delicia."
+    />
+    <meta
+      name="keywords"
+      content="panadería, especialidades, promociones, galería, pan artesanal, ofertas panadería"
+    />
+    <meta name="author" content="Panadería Delicia" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="index.html">
+          <img
+            src="img/Logo_panaderia.jpg"
+            alt="Logo Panadería Delicia"
+            width="40"
+            height="40"
+            class="d-inline-block align-text-top me-2"
+          />
+          Panadería Delicia
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarCollapse"
+          aria-controls="navbarCollapse"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <ul class="navbar-nav me-auto mb-2 mb-md-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="Especialidades.html"
+                >Especialidades</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">Contacto</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Compras.html">Tienda</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main class="mt-5 pt-4">
+      <!-- PRODUCTOS ESTRELLA -->
+      <section
+        id="productos-estrella"
+        class="py-5"
+        aria-labelledby="titulo-productos"
+      >
+        <div class="container">
+          <h2 id="titulo-productos" class="text-center mb-4">
+            Nuestras Obras Maestras
+          </h2>
+          <p class="section-description text-center mb-5">
+            Selección exclusiva de productos que definen nuestra tradición y
+            excelencia.
+          </p>
+
+          <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+            <!-- Producto 1 -->
+            <div class="col">
+              <article class="card h-100 producto-destacado">
+                <img
+                  src="img/pan.jpg"
+                  class="card-img-top"
+                  alt="Pan artesanal de masa madre de 7 granos"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h3 class="card-title">Pan de Masa Madre</h3>
+                  <p class="card-text">
+                    Fermentado 24 horas con masa madre original de 1990. Corteza
+                    crujiente e interior aireado: perfección artesanal.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <span class="price fw-bold text-primary">S/ 4.00</span>
+                    <a href="Compras.html#panes" class="btn btn-primary"
+                      >Comprar</a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="col">
+              <article class="card h-100 producto-destacado">
+                <img
+                  src="img/bizcocho.jpg"
+                  class="card-img-top"
+                  alt="Bizcocho de vainilla con aroma suave"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h3 class="card-title">Bizcocho de Vainilla</h3>
+                  <p class="card-text">
+                    Suave y esponjoso, hecho con vainilla de alta calidad. Un
+                    clásico que despeja recuerdos familiares.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <span class="price fw-bold text-primary">S/ 10.00</span>
+                    <a href="Compras.html#pasteles" class="btn btn-primary"
+                      >Comprar</a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="col">
+              <article class="card h-100 producto-destacado">
+                <img
+                  src="img/pizzascaseras.jpg"
+                  class="card-img-top"
+                  alt="Pizza artesanal con masa de 48 horas"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h3 class="card-title">Pizza Artesanal</h3>
+                  <p class="card-text">
+                    Masa reposada 48 horas, salsa de tomate natural y quesos
+                    selectos. Cada pizza es una experiencia única.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <span class="price fw-bold text-primary">S/ 15.00</span>
+                    <a href="Compras.html#pizzas" class="btn btn-primary"
+                      >Comprar</a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="col">
+              <article class="card h-100 producto-destacado">
+                <img
+                  src="img/pionono.jpg"
+                  class="card-img-top"
+                  alt="Pionono relleno con manjar artesanal"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h3 class="card-title">Pionono Clásico</h3>
+                  <p class="card-text">
+                    Bizcocho suave con manjar artesanal. Una receta con
+                    historia, reinterpretada con excelencia.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <span class="price fw-bold text-primary">S/ 12.00</span>
+                    <a href="Compras.html#dulces" class="btn btn-primary"
+                      >Comprar</a
+                    >
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="text-center mt-5">
+            <a href="Compras.html" class="btn btn-outline-primary btn-lg"
+              >Ver todo el catálogo</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- PROMOCIONES -->
+      <section id="promociones" class="py-5 bg-light">
+        <div class="container">
+          <h2 class="text-center mb-4">Promociones y Ofertas Exclusivas</h2>
+          <p class="section-description text-center mb-5">
+            Aprovecha descuentos especiales y disfruta más por menos.
+          </p>
+
+          <div class="row g-4">
+            <div class="col-md-4">
+              <article class="card h-100">
+                <img
+                  src="img/Pan-Artesanal.jpg"
+                  class="card-img-top"
+                  alt="Oferta pan artesanal"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h3 class="card-title">Pan del Día</h3>
+                  <p class="card-text">¡Lleva 3 panes y paga solo 2!</p>
+                </div>
+                <div class="card-footer">
+                  <a href="Compras.html" class="btn btn-primary w-100"
+                    >Aprovechar</a
+                  >
+                </div>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="card h-100">
+                <img
+                  src="img/Tortas-Delicias.png"
+                  class="card-img-top"
+                  alt="Descuento en tortas de celebración"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h3 class="card-title">¡20% de descuento!</h3>
+                  <p class="card-text">
+                    En tu primera compra de una torta para celebraciones.
+                  </p>
+                </div>
+                <div class="card-footer">
+                  <a href="Compras.html" class="btn btn-primary w-100"
+                    >Aplicar ahora</a
+                  >
+                </div>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="card h-100">
+                <img
+                  src="img/Patel-Cumpleaños.jpg"
+                  class="card-img-top"
+                  alt="Descuento especial de cumpleaños"
+                  loading="lazy"
+                />
+                <div class="card-body">
+                  <h3 class="card-title">Club de Clientes</h3>
+                  <p class="card-text">
+                    Regístrate y recibe 15% en tu cumpleaños.
+                  </p>
+                </div>
+                <div class="card-footer">
+                  <a href="Compras.html" class="btn btn-primary w-100"
+                    >Registrarme</a
+                  >
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= GALERÍA ================= -->
+<section id="galeria" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Galería: Momentos de Sabor</h2>
+        <p class="section-description text-center mb-5">
+            Una muestra visual de la pasión en cada producto.
+        </p>
+        
+        
+
+
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card h-100">
+      <img src="img/panrecien.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Pan Recién Horneado</h5>
+        <p class="card-text">Nuestros panes artesanales salen del horno varias veces al día, 
+                                    garantizando siempre la máxima frescura y ese aroma irresistible 
+                                    que inunda nuestra panadería.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="img/PastelArtesanal.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Pasteles Artesanales</h5>
+        <p class="card-text">Elaborados con las mejores técnicas y ingredientes selectos, 
+                                    nuestros pasteles son el centro de atención en cualquier celebración. 
+                                    Cada capa es una experiencia de sabor.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
+      <img src="img/postres.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Postres Variados</h5>
+        <p class="card-text">Desde clásicos tradicionales hasta creaciones innovadoras, 
+                                    nuestra selección de postres ofrece algo para cada paladar. 
+                                    El dulce final perfecto para cualquier comida.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card h-100">
+      <img src="img/panesvariados.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Variedad de Panes</h5>
+        <p class="card-text">Más de 15 variedades de pan artesanal elaboradas diariamente. 
+                                    Desde el clásico pan francés hasta especialidades con ingredientes 
+                                    locales y técnicas tradicionales.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card h-100">
+      <img src="img/InteriorPanaderia.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Ambiente Acogedor</h5>
+        <p class="card-text">Nuestro espacio fue diseñado para que te sientas como en casa. 
+                                    Disfruta del aroma del pan recién horneado mientras saboreas 
+                                    nuestras especialidades en un ambiente cálido y familiar.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card h-100">
+      <img src="img/Bizcochocafe.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Momentos de Disfrute</h5>
+        <p class="card-text">La combinación perfecta: nuestro bizcocho esponjoso acompañado 
+                                    de una taza de café de calidad. Una experiencia que transforma 
+                                    cualquier momento del día en algo especial.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <h3>Contacto</h3>
+            <p>📞 +51 987 654 321</p>
+            <p>📧 contacto@panaderiadelicia.com</p>
+            <p>📍 Calle Los Girasoles 123, Huancan, Junín</p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h3>Redes Sociales</h3>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="text-white text-decoration-none">Facebook</a>
+              </li>
+              <li>
+                <a href="#" class="text-white text-decoration-none"
+                  >Instagram</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white text-decoration-none">TikTok</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h3>Explora</h3>
+            <ul class="list-unstyled">
+              <li>
+                <a href="index.html" class="text-white text-decoration-none"
+                  >Inicio</a
+                >
+              </li>
+              <li>
+                <a
+                  href="Especialidades.html"
+                  class="text-white text-decoration-none"
+                  >Especialidades</a
+                >
+              </li>
+              <li>
+                <a href="contacto.html" class="text-white text-decoration-none"
+                  >Contacto</a
+                >
+              </li>
+              <li>
+                <a href="Compras.html" class="text-white text-decoration-none"
+                  >Tienda</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="text-center pt-3 border-top border-secondary">
+          <p class="mb-0">
+            &copy; 2025 Panadería Delicia. Todos los derechos reservados.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
